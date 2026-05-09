@@ -100,7 +100,13 @@ io.on('connection', (socket) => {
   });
 });
 
-// Static serving is already configured at line 29: app.use(express.static(__dirname));
+// Static serving
+app.use(express.static(__dirname));
+
+// Explicit fallback to ensure index.html always loads
+app.get('*', (req, res) => {
+  res.sendFile(path.join(__dirname, 'index.html'));
+});
 
 const PORT = process.env.PORT || 3000;
 server.listen(PORT, () => console.log(`Server v2 running on port ${PORT}`));
