@@ -1,0 +1,226 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2b$10$i2nhQsHLBWd4ylGuGqFzbuKQrHLm7TKYiNzbRMEpBXg.agneQ.K1m",
+      "role": "admin",
+      "name": "System Administrator"
+    }
+  ],
+  "entries": [
+    {
+      "id": "E1776246619508",
+      "busNumber": "TN04GH3456",
+      "route": "Route 4 - Pallavaram",
+      "driver": "Kumar S",
+      "entryTime": "2026-04-15T09:50:19.507Z",
+      "confidence": 97,
+      "passengers": 38,
+      "timestamp": 1776246619508
+    },
+    {
+      "id": "E1776246573910",
+      "busNumber": "TN06KL2345",
+      "route": "Route 6 - Vandalur",
+      "driver": "Priya N",
+      "entryTime": "2026-04-15T09:49:33.908Z",
+      "confidence": 99,
+      "passengers": 36,
+      "timestamp": 1776246573910
+    },
+    {
+      "id": "E1776234372201",
+      "busNumber": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "entryTime": "2026-04-15T06:26:13.650Z",
+      "confidence": 97,
+      "passengers": 38,
+      "timestamp": 1776234372201
+    },
+    {
+      "id": "E1776227806368",
+      "busNumber": "TN02CD5678",
+      "route": "Route 2 - Chromepet",
+      "driver": "Murugan K",
+      "entryTime": "2026-04-15T04:36:46.310Z",
+      "confidence": 99,
+      "passengers": 45,
+      "timestamp": 1776227806368
+    },
+    {
+      "id": "E1776227019652",
+      "busNumber": "TN05IJ7890",
+      "route": "Route 5 - Guduvanchery",
+      "driver": "Anand V",
+      "entryTime": "2026-04-15T04:23:39.559Z",
+      "confidence": 97,
+      "passengers": 49,
+      "timestamp": 1776227019652
+    },
+    {
+      "id": "E1776227008703",
+      "busNumber": "TN05IJ7890",
+      "route": "Route 5 - Guduvanchery",
+      "driver": "Anand V",
+      "entryTime": "2026-04-15T04:23:28.593Z",
+      "confidence": 97,
+      "passengers": 48,
+      "timestamp": 1776227008703
+    },
+    {
+      "id": "E1776175848600",
+      "busNumber": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "entryTime": "2026-04-14T14:10:48.595Z",
+      "confidence": 98,
+      "passengers": 47,
+      "timestamp": 1776175848600
+    },
+    {
+      "id": "E1773424469717",
+      "busNumber": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "entryTime": "2026-03-13T17:54:29.716Z",
+      "confidence": 98,
+      "passengers": 43,
+      "timestamp": 1773424469717
+    },
+    {
+      "id": "E1773424457427",
+      "busNumber": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "entryTime": "2026-03-13T17:54:17.425Z",
+      "confidence": 98,
+      "passengers": 46,
+      "timestamp": 1773424457427
+    },
+    {
+      "id": "E1773424445876",
+      "busNumber": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "entryTime": "2026-03-13T17:54:05.874Z",
+      "confidence": 99,
+      "passengers": 49,
+      "timestamp": 1773424445876
+    },
+    {
+      "id": "E1773424321366",
+      "busNumber": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "entryTime": "2026-03-13T17:52:01.365Z",
+      "confidence": 95,
+      "passengers": 41,
+      "timestamp": 1773424321366
+    },
+    {
+      "id": "E1773424310533",
+      "busNumber": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "entryTime": "2026-03-13T17:51:50.531Z",
+      "confidence": 99,
+      "passengers": 42,
+      "timestamp": 1773424310533
+    },
+    {
+      "id": "E1773423380963",
+      "busNumber": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "entryTime": "2026-03-13T17:36:20.961Z",
+      "confidence": 96,
+      "passengers": 41,
+      "timestamp": 1773423380963
+    },
+    {
+      "id": "E1773422903399",
+      "busNumber": "TN03EF9012",
+      "route": "Route 3 - Velachery",
+      "driver": "Selvam R",
+      "entryTime": "2026-03-13T17:28:23.396Z",
+      "confidence": 96,
+      "passengers": 38,
+      "timestamp": 1773422903399
+    },
+    {
+      "id": "E1773422795650",
+      "busNumber": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "entryTime": "2026-03-13T17:26:35.645Z",
+      "confidence": 98,
+      "passengers": 41,
+      "timestamp": 1773422795650
+    }
+  ],
+  "busFleet": [
+    {
+      "number": "TN01AB1234",
+      "route": "Route 1 - Tambaram",
+      "driver": "Rajan M",
+      "capacity": 52,
+      "status": "arrived",
+      "entryTime": "2026-04-15T06:26:13.650Z",
+      "passengers": 38,
+      "isOutOfService": false
+    },
+    {
+      "number": "TN02CD5678",
+      "route": "Route 2 - Chromepet",
+      "driver": "Murugan K",
+      "capacity": 52,
+      "status": "arrived",
+      "entryTime": "2026-04-15T04:36:46.310Z",
+      "passengers": 45,
+      "isOutOfService": false
+    },
+    {
+      "number": "TN04GH3456",
+      "route": "Route 4 - Pallavaram",
+      "driver": "Kumar S",
+      "capacity": 52,
+      "status": "arrived",
+      "entryTime": "2026-04-15T09:50:19.507Z",
+      "passengers": 38
+    },
+    {
+      "number": "TN05IJ7890",
+      "route": "Route 5 - Guduvanchery",
+      "driver": "Anand V",
+      "capacity": 52,
+      "status": "arrived",
+      "entryTime": "2026-04-15T04:23:39.559Z",
+      "passengers": 49
+    },
+    {
+      "number": "TN06KL2345",
+      "route": "Route 6 - Vandalur",
+      "driver": "Priya N",
+      "capacity": 52,
+      "status": "arrived",
+      "entryTime": "2026-04-15T09:49:33.908Z",
+      "passengers": 36
+    },
+    {
+      "number": "TN07MN6789",
+      "route": "Route 7 - Urapakkam",
+      "driver": "Babu T",
+      "capacity": 52,
+      "status": "pending"
+    },
+    {
+      "number": "TN08OP1234",
+      "route": "Route 8 - Perungalathur",
+      "driver": "Senthil D",
+      "capacity": 52,
+      "status": "arrived"
+    }
+  ]
+}
